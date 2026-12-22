@@ -1,0 +1,10 @@
+streamlit
+langgraph
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+chromadb
+sentence-transformers
+requests
+gdown
